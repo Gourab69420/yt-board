@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YT Board</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20h9" />
+          <path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z" />
+        </svg>
+      </div>
+      <div>
+        <h1>YT Board</h1>
+        <p class="subtitle">Minimal YouTube overlay</p>
+      </div>
+    </div>
+    <label class="switch" title="Enable extension">
+      <input type="checkbox" id="enabled" checked />
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <main class="content">
+    <section class="group">
+      <div class="row">
+        <span class="label">Auto-pause when drawing</span>
+        <label class="switch small">
+          <input type="checkbox" id="autoPauseOnDraw" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="row">
+        <span class="label">Auto-remove inks on exit</span>
+        <label class="switch small">
+          <input type="checkbox" id="autoClearOnExit" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="field">
+        <label class="label" for="middleClickScope">Middle-click toggle</label>
+        <select id="middleClickScope">
+          <option value="fullscreen">Fullscreen only</option>
+          <option value="always">Always on video player</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label class="label" for="captureMode">Board &amp; page capture</label>
+        <select id="captureMode">
+          <option value="video">Video frame + ink</option>
+          <option value="dark">Dark whiteboard</option>
+          <option value="light">Light whiteboard</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label class="label" for="pdfLayout">PDF page layout</label>
+        <select id="pdfLayout">
+          <option value="fit">Fit video aspect (16:9)</option>
+          <option value="a4_landscape">A4 landscape</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="shortcuts">
+      <h2>Shortcuts</h2>
+      <div class="grid">
+        <span><kbd>Middle Click</kbd></span><span>Toggle draw (fullscreen)</span>
+        <span><kbd>Alt+D</kbd></span><span>Toggle draw anytime</span>
+        <span><kbd>P / H / E</kbd></span><span>Pen / Highlighter / Eraser</span>
+        <span><kbd>L / A / R</kbd></span><span>Line / Arrow / Rect</span>
+        <span><kbd>1 – 6</kbd></span><span>Quick colors</span>
+        <span><kbd>[ / ]</kbd></span><span>Brush size</span>
+        <span><kbd>Ctrl+Z / Y</kbd></span><span>Undo / Redo</span>
+        <span><kbd>Ctrl+S</kbd></span><span>Save page</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="status">Saved locally in your browser</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
