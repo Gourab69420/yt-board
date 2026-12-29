@@ -11,11 +11,18 @@ Minimalistic drawing overlay Chrome/Edge extension for YouTube with fullscreen m
 - **Multi-Page PDF Export**: Offline, zero-dependency PDF 1.4 generator (`Fit 16:9` or `A4 Landscape`) plus individual image download.
 - **Settings Popup**: Toggle auto-pause while drawing, auto-remove inks on exit, middle-click scope, board mode, and PDF layout.
 
-## Installation (Unpacked)
+## Installation
 
-1. Open `chrome://extensions` (or `edge://extensions`).
-2. Enable **Developer mode**.
-3. Click **Load unpacked** and select this repository folder.
+### Option 1: Download Release (Recommended)
+1. Download `yt-board-v1.0.0.zip` from the [Latest Release](https://github.com/Gourab69420/yt-board/releases/latest).
+2. Extract the `.zip` folder anywhere on your computer.
+3. Open `chrome://extensions` (or `edge://extensions`) and enable **Developer mode**.
+4. Click **Load unpacked** and select the extracted folder.
+
+### Option 2: From Source
+1. Clone or download this repository.
+2. Open `chrome://extensions` (or `edge://extensions`) and enable **Developer mode**.
+3. Click **Load unpacked** and select the `yt-board` folder.
 
 ## Shortcuts
 
